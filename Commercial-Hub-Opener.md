@@ -11,21 +11,25 @@ When following this opener the following should be prioritized:
     - Try to settle on rivers, as commercial hubs placed next to them get +2 to their gold output
 
 ## Creating a Trade Capital
-The city you send your internal trade routes to, shortened to the Trade Capital for this article, is one of the most important parts of this opener. Increasing the value of this city as a destination for trade routes is a key component of this opener.
+The city you send your internal trade routes to, shortened to "Trade Capital" for this article, is one of the most important parts of this opener. Increasing the yields of trade routes to this city increases the stats of your entire empire. There are two ways to increase these yields: building districts, and governor promotions.
+
+### Governor Promotions
+Magnus or Moksha both offer excellent buffs to internal trade routes. Pingala also has a bonus to internals that **you should not use**.
+- Magnus: Surplus Logistics buffs food and production on trade routes to his city by one. 
+- Moksha: Divine Architect increases food by 1, and culture by 2, but requires an gov title.
+- Pingala: Shared Knowledge increases food by 1, and science by 3. **Don't use this unless you know what you're doing**
+
+More information can be found on the [[Governors]] page.
 
 ## Golden Age
+Classical:
+- Pen, Brush and Voice should always be selected first, as this helps rush Feudalism.
 
-### Classical
-Pen, Brush and Voice should always be selected first, as this helps rush Feudalism.
+Medieval:
+- Free Inquiry is standard for the boost to techs. To get the full benefit from the science granted by gold adjacency, use the Town Charters policy card granted by the Guilds civic to double gold adjacency.
 
-### Medieval
-Free Inquiry is standard for the boost to techs. To get the full benefit from the science granted by gold adjacency, use the Town Charters policy card granted by the Guilds civic to double gold adjacency.
-
-### Renaissance and Later
-After this point golden ages are very situational. Check the [[Golden Age]] page for more.
-
-## Governors
-Magnus or Moksha are both good options for spending early governor titles due to their buffs to internal trade routes. More information can be found on the [[Governors]] page.
+Renaissance and Later:
+- After this point golden ages are very situational. Check the [[Golden Age]] page for more.
 
 ## Tech Pathing
 For this opener, the focus should be on rushing Currency (which unlocks com hubs) as soon as possible, route shown below.
