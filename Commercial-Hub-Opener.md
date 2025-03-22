@@ -1,1 +1,1 @@
-The [[Commercial Hub Opener]] is the default build order for civs, and the most important to learn. It [[scales|Scaling]] by building 
+The [[Commercial Hub Opener]] is the default build opener, and the most important to learn. It [[scales|Scaling]] via [[Trade Routes]] that provide a boost of [[Food]] and [[Production]] to cities.
