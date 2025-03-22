@@ -21,3 +21,6 @@ Magnus or Moksha both offer excellent buffs to internal trade routes. Pingala al
 - Pingala: Shared Knowledge increases food by 1, and science by 3. **Don't use this unless you know what you're doing**
 
 More information can be found on the [[Governors]] page.
+
+# External Trade Routes
+External Trade routes are key to keeping pace in the [[Midgame]] and [[Endgame]], and should be pivoted to upon obtaining the Wisselbanken policy card through the Diplomatic Service civic. They can also be beneficial in the early game when trading to a cultural city state you have assigned Amani to.
