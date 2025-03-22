@@ -10,10 +10,8 @@ For this opener, the focus should be on rushing Currency (which unlocks com hubs
 ![image](https://github.com/user-attachments/assets/7d123a6a-c63a-4c84-9a06-21854a0aa480)
 
 ### Eurekas
-The tech pathing requires two eurekas, listed below
 Meet another civilization: Send your starter barbarian and scout far away to find another civ.
 Make a [[Trade Route]]: Rush Foreign Trade in the civic tree, then buy a trader in your second city to send to your capital.
-
 
 ### Extra Notes
 - A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmanship
@@ -24,6 +22,9 @@ The commercial hub opener only depends on hitting a single civic earlier than us
 
 ![image](https://github.com/user-attachments/assets/d734afd2-1f48-4c5e-8471-103ba70d9198)
 
-
 ### Inspirations
 Discover a second continent: Like meet another civilization, this can be achieved by simply sending units to explore far from your spawn.
+
+### Extra notes
+- The bottom half of the tree starting with Mysticism can be delayed until the envoys or wonders are needed
+- Naval tradition can be skipped entirely
