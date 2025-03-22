@@ -1,5 +1,5 @@
 ## Definition
-A naval civ is any civ that typically starts with a [[Harbor Opener]]
+A naval civ is any civ that typically starts with a [[Harbor Opener]]. About 10/78 available picks are naval civs.
 
 ## Standard Naval Civs
 - Australia
