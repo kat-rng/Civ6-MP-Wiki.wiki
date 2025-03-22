@@ -21,6 +21,9 @@ Free Inquiry is standard for the boost to techs. To get the full benefit from th
 ### Renaissance and Later
 After this point golden ages are very situational. Check the [[Golden Age]] page for more.
 
+## Governors
+Magnus or Moksha are both good options for spending early governor titles due to their buffs to internal trade routes. More information can be found on the [[Governors]] page.
+
 ## Tech Pathing
 For this opener, the focus should be on rushing Currency (which unlocks com hubs) as soon as possible, route shown below.
 
