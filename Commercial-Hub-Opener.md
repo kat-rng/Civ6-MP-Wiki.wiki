@@ -52,4 +52,4 @@ The commercial hub opener only depends on hitting a single civic earlier than us
 ### Extra notes
 - The bottom half of the tree starting with Mysticism can be delayed until the envoys or wonders are needed
 - Naval tradition can be skipped entirely
-- Guilds should be prioritized after feudalism for the +100% gold adjacency given by the Town Charters policy card. This is key to maximizing the science granted by a Free Inquiry golden age.
+- Guilds should be prioritized after feudalism for the +100% gold adjacency on commercial hubs given by the Town Charters policy card. This is key to maximizing the science granted by a Free Inquiry golden age.
