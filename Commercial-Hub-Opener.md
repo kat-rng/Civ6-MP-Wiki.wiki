@@ -15,7 +15,7 @@ When following this opener the following should be prioritized:
     - Settle inland, as coasts require extra techs to exploit, and harbors are far less useful since markets already provide trade route capacity
     - Try to settle on rivers, as commercial hubs placed next to them get +2 to their gold output
 
-Go to [[Trade Routes]](#Internal Trade Routes)
+Go to [[Trade Routes#Internal Trade Routes]] for more information on maximizing trade route yields.
 
 ## Golden Age
 Classical:
