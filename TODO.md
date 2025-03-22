@@ -5,6 +5,8 @@ Lists
 * [[List of Unorthodox Civs]]
 
 Openers
+* [[Basic Openers]]
+* [[Commercial Hub Opener]]
 * [[Harbor Opener]]
 * [[Holy Site Opener]]
 * [[Gaul Opener]]?
