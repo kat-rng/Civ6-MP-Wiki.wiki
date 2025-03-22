@@ -10,9 +10,11 @@ The tech pathing requires two eurekas, listed below
 Meet another civilization: Send your starter barbarian and scout far away to find another civ.
 Make a [[Trade Route]]: Rush Foreign Trade in the civic tree, then buy a trader in your second city to send to your capital.
 
-A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmenship
+A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmanship
 
 ## Civic Pathing
-This 
+The commercial hub opener only depends on hitting a single civic earlier than usual: Foreign Trade. This unlocks traders, a key part of the commercial hub opener.
+![image](https://github.com/user-attachments/assets/2d6aa61c-d321-4462-a883-5a92ef25fad2)
+
 
 ### Inspirations
