@@ -16,8 +16,10 @@ When following this opener the following should be prioritized:
 Pen, Brush and Voice should always be selected first, as this helps rush Feudalism.
 
 ### Medieval
-Free Inquiry is standard for the boost to techs, and by 
+Free Inquiry is standard for the boost to techs. To get the full benefit from the science granted by gold adjacency, use the Town Charters policy card granted by the Guilds civic to double gold adjacency.
 
+### Renaissance and Later
+After this point golden ages are very situational. Check the [[Golden Age]] page for more.
 
 ## Tech Pathing
 For this opener, the focus should be on rushing Currency (which unlocks com hubs) as soon as possible, route shown below.
