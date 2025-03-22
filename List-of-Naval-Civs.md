@@ -1,3 +1,7 @@
+## Definition
+A naval civ is any civ that typically starts with a [[Harbor Opener]]
+
+## Standard Naval Civs
 - Australia
     - John Curtin
 - Netherlands
@@ -16,7 +20,7 @@
 - Portugal
     - Joao III
 
-Edge Cases
+## Edge Cases
 - Norway
     - Harald Hardrada (Konge)
     - Harald Hardrada (Varangian)
