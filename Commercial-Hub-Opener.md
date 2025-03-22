@@ -64,7 +64,7 @@ The commercial hub opener only depends on hitting a single civic earlier than us
 ![image](https://github.com/user-attachments/assets/d734afd2-1f48-4c5e-8471-103ba70d9198)
 
 ### Inspirations
-Discover a second continent: Like meet another civilization, this can be achieved by simply sending units to explore far from your spawn.
+- Discover a second continent: Like meet another civilization, this can be achieved by simply sending units to explore far from your spawn.
 
 ### Extra notes
 - The bottom half of the tree starting with Mysticism can be delayed until the envoys or wonders are needed
