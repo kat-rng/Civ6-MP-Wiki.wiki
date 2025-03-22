@@ -1,53 +1,53 @@
-[[List of Naval Civs]]
+* [[List of Naval Civs]]
 
-[[List of Comhub Civs]]
+* [[List of Comhub Civs]]
 
-[[List of Religious Civs]]
+* [[List of Religious Civs]]
 
-[[List of Unorthodox Civs]]
+* [[List of Unorthodox Civs]]
 
-[[Harbor Opener]]
+* [[Harbor Opener]]
 
-[[Holy Site Opener]]
+* [[Holy Site Opener]]
 
-[[Golden Age]]
+* [[Golden Age]]
 
-[[City Placement]]
+* [[City Placement]]
 
-[[Scaling]]
+* [[Scaling]]
 
-[[Early Game]]
+* [[Early Game]]
 
-[[Midgame]]
+* [[Midgame]]
 
-[[Endgame]]
+* [[Endgame]]
 
-[[Settler Timing]]
+* [[Settler Timing]]
 
-[[Amenities]]
+* [[Amenities]]
 
-[[Governor Selection]]
+* [[Governor Selection]]
 
-[[Scaling]]
+* [[Scaling]]
 
-[[Science]]
+* [[Science]]
 
-[[Culture]]
+* [[Culture]]
 
-[[Governors]]
+* [[Governors]]
 
-[[Great People]]
+* [[Great People]]
 
-[[Warfare]]
+* [[Warfare]]
 
-[[Spending Excess Production]]
+* [[Spending Excess Production]]
 
-[[Science Victory]]
+* [[Science Victory]]
 
-[[Culture Victory]]
+* [[Culture Victory]]
 
-[[Religious Victory]]
+* [[Religious Victory]]
 
-[[Playing for Second]]
+* [[Playing for Second]]
 
-[[Playing to Civ Bonuses]]
+* [[Playing to Civ Bonuses]]
