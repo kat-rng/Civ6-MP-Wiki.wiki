@@ -2,10 +2,11 @@
 The [[Commercial Hub Opener]] is the default opener, and the most important of the [[Standard Openers]] to learn. It focuses on constructing commercial hubs and creating internal trade routes, which provide gold and food/production respectively.
 
 ## Rationale
-Districts get more expensive as more techs are researched, so by rushing currency and minimizng techs researched, the 
+Districts get more expensive as more techs are researched, so by rushing currency and minimizing techs researched, districts can be produced for cheap while trade routes can increase food and production while working towards feudalism.
 
 ## Priorities
 When following this opener the following should be prioritized:
+- Rush currency to unlock commercial hubs
 - Construct commercial hubs and markets in every city as soon as possible
 - Use full trade route capacity for internal trade routes to the capital to increase food and production
 - Use gold to buy buildings, traders, and get era score.
