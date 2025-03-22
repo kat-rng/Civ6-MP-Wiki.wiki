@@ -50,8 +50,8 @@ For this opener, the focus should be on rushing Currency (which unlocks com hubs
 ![image](https://github.com/user-attachments/assets/7d123a6a-c63a-4c84-9a06-21854a0aa480)
 
 ### Eurekas
-Meet another civilization: Send your starter barbarian and scout far away to find another civ.
-Make a [[Trade Route]]: Rush Foreign Trade in the civic tree, then buy a trader in your second city to send to your capital.
+- Meet another civilization: Send your starter barbarian and scout far away to find another civ.
+- Make a [[Trade Route]]: Rush Foreign Trade in the civic tree, then buy a trader in your second city to send to your capital.
 
 ### Extra Notes
 - A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmanship
