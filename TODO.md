@@ -23,10 +23,10 @@ Mechanics
 * [[Alliance]]
 
 Gameplay
-* [[Scaling]]
 * [[Early Game]]
 * [[Midgame]]
 * [[Endgame]]
+* [[Scaling]]
 * [[Settler Timing]]
 * [[Warfare]]
 * [[Spending Excess Production]]
