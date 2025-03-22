@@ -2,7 +2,7 @@
 The [[Commercial Hub Opener]] is the default opener, and the most important of the [[Standard Openers]] to learn. It focuses on constructing commercial hubs and creating internal trade routes, which provide gold and food/production respectively.
 
 ## Rationale
-Districts get more expensive as more techs are researched, so by rushing currency and minimizng 
+Districts get more expensive as more techs are researched, so by rushing currency and minimizng techs researched, the 
 
 ## Priorities
 When following this opener the following should be prioritized:
@@ -15,7 +15,7 @@ When following this opener the following should be prioritized:
     - Try to settle on rivers, as commercial hubs placed next to them get +2 to their gold output
 
 ## Creating a Trade Capital
-The city you send your internal trade routes to, shortened to "Trade Capital" for this article, is one of the most important parts of this opener. Increasing the yields of trade routes to this city increases the stats of your entire empire. There are two ways to increase these yields: building districts, and governor promotions.
+The city you send your internal trade routes to, shortened to "Trade Capital" for this article, is one of the most important parts of this opener. It will usually be your actual capital, since it is the easiest to build up. Increasing the yields of trade routes to this city increases the stats of your entire empire. There are two ways to increase these yields: building districts, and governor promotions.
 
 ### District Bonuses
 Breaking down districts by benefits to internal trade routes:
@@ -23,7 +23,7 @@ Breaking down districts by benefits to internal trade routes:
 - Food: Campus, Holy Site, Preserve, Theater Square, Entertainment Complex, and Water Park
 - Food and Production: Government Plaza and Diplomatic Quarter
 
-Due to the extremely good bonuses for government plaza and diplomatic quarter, try to place both in your trade capital. Moreover, to hit the population requirements for districts sooner, try to create tile improvements in your capital.
+Due to the extremely good bonuses for government plaza and diplomatic quarter, try to place both in your trade capital. Moreover, to hit the population requirements for districts sooner, try to create food-increasing tile improvements in your trade capital.
 
 ### Governor Promotions
 Magnus or Moksha both offer excellent buffs to internal trade routes. Pingala also has a bonus to internals that **you should not use**.
@@ -55,6 +55,7 @@ Make a [[Trade Route]]: Rush Foreign Trade in the civic tree, then buy a trader 
 ### Extra Notes
 - A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmanship
 - If no coastal cities are settled, avoid celestial navigation and astrology entirely, as researching them makes [[District Discounting]] harder, and the tech tree can be completed without them.
+- After researching currency and a tile-improvement granting tech, try to rush Apprenticeship to increase the production of mines in the [[Midgame]].
 
 ## Civic Pathing
 The commercial hub opener only depends on hitting a single civic earlier than usual: Foreign Trade. This unlocks traders, a key part of the commercial hub opener. Unlike the techs, however, it is acceptable to delay foreign trade to take craftsmanship, as it generally will still be done before you begin increasing your trade route capacity by constructing markets in your commercial hubs.
