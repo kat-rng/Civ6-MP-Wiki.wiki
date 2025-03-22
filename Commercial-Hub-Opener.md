@@ -15,24 +15,7 @@ When following this opener the following should be prioritized:
     - Settle inland, as coasts require extra techs to exploit, and harbors are far less useful since markets already provide trade route capacity
     - Try to settle on rivers, as commercial hubs placed next to them get +2 to their gold output
 
-## Creating a Trade Capital
-The city you send your internal trade routes to, shortened to "Trade Capital" for this article, is one of the most important parts of this opener. It will usually be your actual capital, since it is the easiest to build up. Increasing the yields of trade routes to this city increases the stats of your entire empire. There are two ways to increase these yields: building districts, and governor promotions.
-
-### District Bonuses
-Breaking down districts by benefits to internal trade routes:
-- Production: Encampment, Commercial Hub, Harbor, Industrial Zone, Aerodrome
-- Food: Campus, Holy Site, Preserve, Theater Square, Entertainment Complex, and Water Park
-- Food and Production: Government Plaza and Diplomatic Quarter
-
-Due to the extremely good bonuses for government plaza and diplomatic quarter, try to place both in your trade capital. Moreover, to hit the population requirements for districts sooner, try to create food-increasing tile improvements in your trade capital.
-
-### Governor Promotions
-Magnus or Moksha both offer excellent buffs to internal trade routes. Pingala also has a bonus to internals that **you should not use**.
-- Magnus: Surplus Logistics buffs food and production on trade routes to his city by one. 
-- Moksha: Divine Architect increases food by 1, and culture by 2, but requires an gov title.
-- Pingala: Shared Knowledge increases food by 1, and science by 3. **Don't use this unless you know what you're doing**
-
-More information can be found on the [[Governors]] page.
+Go to [[Trade Routes]](#Internal Trade Routes)
 
 ## Golden Age
 Classical:
