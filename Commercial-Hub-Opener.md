@@ -6,10 +6,9 @@ When following this opener the following should be prioritized:
 - Construct commercial hubs and markets in every city as soon as possible
 - Use full trade route capacity for internal trade routes to the capital to increase food and production
 - Use gold to buy buildings, traders, and get era score.
-
-## Early Settlements
-Early settlements when following this opener should lean towards settling on rivers, as they offer a +2 gold bonus to commercial hubs placed next to them. Coasts should be avoided as well, as they require a larger detour on the tech tree to exploit their resources.
-
+- Early on:
+    - Settle inland, as coasts require extra techs to exploit, and harbors are far less useful since markets already provide trade route capacity
+    - 
 ## Tech Pathing
 For this opener, the focus should be on rushing Currency (which unlocks com hubs) as soon as possible, route shown below.
 
