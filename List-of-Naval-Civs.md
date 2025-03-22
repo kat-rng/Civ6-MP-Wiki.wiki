@@ -15,3 +15,10 @@
     - Dido
 - Portugal
     - Joao III
+
+Edge Cases
+- Norway
+    - Harald Hardrada (Konge)
+    - Harald Hardrada (Varangian)
+- Spain
+    - Philip II
