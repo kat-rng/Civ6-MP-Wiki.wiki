@@ -11,7 +11,7 @@ When following this opener the following should be prioritized:
     - Try to settle on rivers, as commercial hubs placed next to them get +2 to their gold output
 
 ## Creating a Trade Capital
-A Trade Capital is the city you send all the trade routes to.
+The city you send your internal trade routes to, shortened to the Trade Capital for this article, is one of the most important parts of this opener. Increasing the value of this city as a destination for trade routes is a key component of this opener.
 
 ## Golden Age
 
