@@ -1,6 +1,9 @@
 ## Overview
 The [[Commercial Hub Opener]] is the default opener, and the most important of the [[Standard Openers]] to learn. It focuses on constructing commercial hubs and creating internal trade routes, which provide gold and food/production respectively.
 
+## Early Settlements
+Early settlements when following this opener should lean towards settling on rivers, as they offer a +2 gold bonus to commercial hubs placed next to them. Coasts should be avoided as well, as they require a larger detour on the tech tree to exploit their resources.
+
 ## Tech Pathing
 For this opener, the focus should be on rushing Currency (which unlocks com hubs) as soon as possible, route shown below.
 
@@ -11,7 +14,10 @@ The tech pathing requires two eurekas, listed below
 Meet another civilization: Send your starter barbarian and scout far away to find another civ.
 Make a [[Trade Route]]: Rush Foreign Trade in the civic tree, then buy a trader in your second city to send to your capital.
 
-A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmanship
+
+### Extra Notes
+- A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmanship
+- If no coastal cities are settled, avoid celestial navigation and astrology entirely, as researching them makes [[District Discounting]] harder, and the tech tree can be completed without them.
 
 ## Civic Pathing
 The commercial hub opener only depends on hitting a single civic earlier than usual: Foreign Trade. This unlocks traders, a key part of the commercial hub opener. Unlike the techs, however, it is acceptable to delay foreign trade to take craftsmanship, as it generally will still be done before you begin increasing your trade route capacity by constructing markets in your commercial hubs.
