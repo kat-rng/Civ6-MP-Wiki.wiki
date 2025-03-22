@@ -1,8 +1,10 @@
-## Overview
-Internal trade routes are the bedrock of early game civ
+# Internal Trade Routes
+Internal trade routes are a key component of both the [[Harbor Opener]] and [[Commercial Hub Opener]]. They provide two of the key early game resources--food and production--to every city in your empire. This is achieved by sending all your internal trade routes to a large city, usually your capital, with the government plaza and Magnus or Moksha assigned to maximize yields. 
+
+The one exception to running internals is sending trade routes to a city state you have assigned Amani to, as explained in the external trade routes section.
 
 ## Creating a Trade Capital
-The city you send your internal trade routes to, shortened to "Trade Capital" for this article, is one of the most important parts of this opener. It will usually be your actual capital, since it is the easiest to build up. Increasing the yields of trade routes to this city increases the stats of your entire empire. There are two ways to increase these yields: building districts, and governor promotions.
+The city you send your internal trade routes to, shortened to "Trade Capital" for this article, is one of the most important parts of maximizing the benefit of internals. It will usually be your actual capital, since it is the easiest to build up. Increasing the yields of trade routes to this city increases the stats of your entire empire. There are two ways to increase these yields: building districts, and governor promotions.
 
 ### District Bonuses
 Breaking down districts by benefits to internal trade routes:
