@@ -1,0 +1,17 @@
+- Australia
+    - John Curtin
+- Netherlands
+    - Wilhelmina
+- England
+    - Victoria (Age of Empire)
+    - Victoria (Age of Steam)
+    - Elanor of Aquitaine (English)
+    - Elizabeth I
+- Indonesia
+    - Gitarja
+- Maori
+    - Kupe
+- Phoenicia
+    - Dido
+- Portugal
+    - Joao III
