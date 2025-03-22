@@ -14,6 +14,7 @@ A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three t
 
 ## Civic Pathing
 The commercial hub opener only depends on hitting a single civic earlier than usual: Foreign Trade. This unlocks traders, a key part of the commercial hub opener. Unlike the techs, however, it is acceptable to delay foreign trade to take craftsmanship, as it generally will still be done before you begin increasing your trade route capacity by constructing markets in your commercial hubs.
+
 ![image](https://github.com/user-attachments/assets/d734afd2-1f48-4c5e-8471-103ba70d9198)
 
 
