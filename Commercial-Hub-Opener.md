@@ -1,6 +1,12 @@
 ## Overview
 The [[Commercial Hub Opener]] is the default opener, and the most important of the [[Standard Openers]] to learn. It focuses on constructing commercial hubs and creating internal trade routes, which provide gold and food/production respectively.
 
+## Priorities
+When following this opener the following should be prioritized:
+- Construct commercial hubs and markets in every city as soon as possible
+- Use full trade route capacity for internal trade routes to the capital to increase food and production
+- Use gold to buy buildings, traders, and get era score.
+
 ## Early Settlements
 Early settlements when following this opener should lean towards settling on rivers, as they offer a +2 gold bonus to commercial hubs placed next to them. Coasts should be avoided as well, as they require a larger detour on the tech tree to exploit their resources.
 
