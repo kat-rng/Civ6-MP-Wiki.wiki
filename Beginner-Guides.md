@@ -1,1 +1,1 @@
-[[Novice Openers]]
+[[Standard Openers]]
