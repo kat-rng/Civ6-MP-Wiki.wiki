@@ -3,6 +3,7 @@ The [[Commercial Hub Opener]] is the default opener, and the most important of t
 
 ## Tech Pathing
 For this opener, the focus should be on rushing Currency (which unlocks com hubs) as soon as possible, route shown below.
+
 ![image](https://github.com/user-attachments/assets/7d123a6a-c63a-4c84-9a06-21854a0aa480)
 
 ### Eurekas
