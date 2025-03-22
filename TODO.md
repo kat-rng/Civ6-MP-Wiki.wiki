@@ -26,7 +26,6 @@ Gameplay
 * [[Midgame]]
 * [[Endgame]]
 * [[Settler Timing]]
-* [[Scaling]]
 * [[Warfare]]
 * [[Spending Excess Production]]
 
