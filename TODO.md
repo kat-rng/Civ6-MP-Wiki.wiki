@@ -6,13 +6,13 @@ Lists
 
 Openers
 * [[Standard Openers]]
-* [[Commercial Hub Opener]]
+* [[Commercial Hub Opener]] - Done?
 * [[Harbor Opener]]
 * [[Holy Site Opener]]
 * [[Gaul Opener]]?
 
 Mechanics
-* [[Trade Routes]]
+* [[Trade Routes]] - Needs info on externals
 * [[Golden Age]]
 * [[City Placement]]
 * [[Amenities]]
