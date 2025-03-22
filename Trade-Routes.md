@@ -1,5 +1,5 @@
 # Trade Route Capacity
-Trade route capacity can be obtained through two primary vectors: Market/Lighthouse buildings, and certain Great Merchants/Admirals. 
+Trade route capacity can be obtained through two primary vectors: Market/Lighthouse buildings, certain Great Merchants/Admirals, and [[Wonders]].
 
 # Internal Trade Routes
 Internal trade routes are a key component of both the [[Harbor Opener]] and [[Commercial Hub Opener]]. They provide two of the key early game resources--food and production--to every city in your empire. This is achieved by sending all your internal trade routes to a large city, usually your capital, with the government plaza and Magnus or Moksha assigned to maximize yields. 
