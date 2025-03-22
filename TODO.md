@@ -23,6 +23,7 @@ Mechanics
 * [[Alliance]]
 
 Gameplay
+* [[Internal Trade Routes]]
 * [[Early Game]]
 * [[Midgame]]
 * [[Endgame]]
