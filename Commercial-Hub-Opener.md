@@ -13,8 +13,9 @@ Make a [[Trade Route]]: Rush Foreign Trade in the civic tree, then buy a trader 
 A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmanship
 
 ## Civic Pathing
-The commercial hub opener only depends on hitting a single civic earlier than usual: Foreign Trade. This unlocks traders, a key part of the commercial hub opener.
+The commercial hub opener only depends on hitting a single civic earlier than usual: Foreign Trade. This unlocks traders, a key part of the commercial hub opener. Unlike the techs, however, it is acceptable to delay foreign trade to take craftsmanship, as it generally will still be done before you begin increasing your trade route capacity by constructing markets in your commercial hubs.
 ![image](https://github.com/user-attachments/assets/2d6aa61c-d321-4462-a883-5a92ef25fad2)
 
 
 ### Inspirations
+Discover a second continent: Like meet another civilization, this can be achieved by simply sending units to explore far from your spawn.
