@@ -21,6 +21,7 @@ Mechanics
 * [[Science]]
 * [[Culture]]
 * [[Alliance]]
+* [[Wonders]]
 
 Gameplay
 * [[Internal Trade Routes]]
