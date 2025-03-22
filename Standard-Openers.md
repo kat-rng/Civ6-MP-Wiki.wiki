@@ -2,4 +2,4 @@
 
 A [[Commercial Hub Opener]], [[Harbor Opener]], and [[Holy Site Opener]]. New players should stick to the [[Commercial Hub Opener]] and [[Harbor Opener]], as these are far easier to learn and require less consideration for civ-specific bonuses compared to the [[Holy Site Opener]]. Information on how each opener plays can be found on their specific pages.
 
-For the first city, the 
+For the first city, the [[Build Order]] is to construct two scouts, followed by two settlers. This is typically followed by a monument, for culture, or a builder, to construct three tile improvements. This is the standard build order for each opening unless otherwise stated.
