@@ -8,7 +8,17 @@ When following this opener the following should be prioritized:
 - Use gold to buy buildings, traders, and get era score.
 - Early on:
     - Settle inland, as coasts require extra techs to exploit, and harbors are far less useful since markets already provide trade route capacity
-    - 
+    - Try to settle on rivers, as commercial hubs placed next to them get +2 to their gold output
+
+## Golden Age
+
+### Classical
+Pen, Brush and Voice should always be selected first, as this helps rush Feudalism.
+
+### Medieval
+Free Inquiry is standard for the boost to techs, and by 
+
+
 ## Tech Pathing
 For this opener, the focus should be on rushing Currency (which unlocks com hubs) as soon as possible, route shown below.
 
@@ -33,3 +43,4 @@ Discover a second continent: Like meet another civilization, this can be achieve
 ### Extra notes
 - The bottom half of the tree starting with Mysticism can be delayed until the envoys or wonders are needed
 - Naval tradition can be skipped entirely
+- Guilds should be prioritized after feudalism for the +100% gold adjacency given by the Town Charters policy card. This is key to maximizing the science granted by a Free Inquiry golden age.
