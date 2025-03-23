@@ -14,15 +14,22 @@ A naval civ is any civ that typically starts with a [[Harbor Opener]]. About 10/
 - Indonesia
     - Gitarja
 - Maori
-    - Kupe
+    - Kupe*
 - Phoenicia
     - Dido
 - Portugal
     - Joao III
 
 ## Edge Cases
+- Japan
+    - Hojo Tokimune
+    - Tokugawa*
 - Norway
     - Harald Hardrada (Konge)
     - Harald Hardrada (Varangian)
 - Spain
     - Philip II
+
+## Footnotes
+*Frequently banned
+
