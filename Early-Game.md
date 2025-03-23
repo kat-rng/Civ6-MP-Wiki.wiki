@@ -4,7 +4,7 @@ The early game is characterized by a rush for Feudalism, the tech that starts th
 # Why Science is Bad in the Early Game
 There are two factors that make science bad for empire development in the early game
 1. There is a lack of techs that improve food and production in the early game
-2. Every tech researched makes districts more expensive
+2. Every tech researched makes districts more expensive, making the development of new cities harder
 
 This makes science production a net negative to empire development in the early game.
 
