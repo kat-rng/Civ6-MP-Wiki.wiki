@@ -1,21 +1,27 @@
 ## Overview
-The [[Harbor Opener]] is an alternative opener, and the most important of the [[Standard Openers]] to learn. It focuses on constructing commercial hubs and creating internal trade routes, which provide gold and food/production respectively.
+The [[Harbor Opener]] is an alternative opener, and the second easiest [[Standard Opener|Standard Openers]]. It focuses on constructing harbors and later some commercial hubs and creating internal trade routes, which provide gold and food/production respectively.
 
 ## Rationale
 Districts get more expensive as more techs are researched, so by rushing currency and minimizing techs researched, districts can be produced for cheap while trade routes can increase food and production while working towards feudalism.
 
 ## Priorities
 When following this opener the following should be prioritized:
-- Rush currency to unlock commercial hubs
-- Construct commercial hubs and markets in every city as soon as possible
+- Rush celestial navigation to unlock harbors
+- Construct harbors and lighthouses in every city as soon as possible
 - Use full trade route capacity for internal trade routes to the capital to increase food and production
-- Use gold to buy buildings, traders, and get era score.
-- Place the government plaza in whatever city you send your traders to to get +1 to food and production.
+- Identify nearby lakes, as these make for excellent city locations
+- Use gold to buy buildings, traders, and get era score
+- Buy or produce granaries in cities with low housing
+- Place the government plaza in whatever city you send your traders to to get +1 to food and production
 - Early on:
-    - Settle inland, as coasts require extra techs to exploit, and harbors are far less useful since markets already provide trade route capacity
+    - Settle on the coast, as harbors will be your primary district for the early game
+    - Try to get at least two coastal settles before settling inland
     - Try to settle on rivers, as commercial hubs placed next to them get +2 to their gold output
 
 Go to [[Trade Routes#Internal Trade Routes]] for more information on maximizing trade route yields.
+
+## Alternate First City Build Order
+For your first city, a strong alternate build order involves following the path: scout -> builder -> settler -> settler. This differs from the usual two scout start. This can be taken to trigger the eureka for celestial navigation by improving two sea resources, after which the builder can be used to scout the coastline. 
 
 ## Golden Age
 Classical:
@@ -28,18 +34,18 @@ Renaissance and Later:
 - After this point golden ages are very situational. Check the [[Golden Age]] page for more.
 
 ## Tech Pathing
-For this opener, the focus should be on rushing Currency (which unlocks com hubs) as soon as possible, route shown below.
+For this opener, the focus should be on rushing Celestial Navigation (which unlocks harbors) as soon as possible, route shown below.
 
-![image](https://github.com/user-attachments/assets/7d123a6a-c63a-4c84-9a06-21854a0aa480)
+![image](https://github.com/user-attachments/assets/7d7517af-b0bf-4cde-8c6e-ac67d11e973b)
 
 ### Eurekas
-- Meet another civilization: Send your starter barbarian and scout far away to find another civ.
+- Found a city on the Coast: Your first city should be a coastal city, so this is easy. **Settling on a lake does not count for this**.
 - Make a [[Trade Route|Trade Routes]]: Rush Foreign Trade in the civic tree, then buy a trader in your second city to send to your capital.
 
 ### Extra Notes
 - A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmanship
-- If no coastal cities are settled, avoid celestial navigation and astrology entirely, as researching them makes [[District Discounting]] harder, and the tech tree can be completed without them.
-- After researching currency and a tile-improvement granting tech, try to rush Apprenticeship to increase the production of mines in the [[Midgame]].
+- Researching currency will be necessary for some inland cities, see [[Commercial Hub Opener##Tech Pathing]] for information on this.
+- After researching celestial navigation and a tile-improvement granting tech, try to rush Apprenticeship to increase the production of mines in the [[Midgame]].
 
 ## Civic Pathing
 The commercial hub opener only depends on hitting a single civic earlier than usual: Foreign Trade. This unlocks traders, a key part of the commercial hub opener. Unlike the techs, however, it is acceptable to delay foreign trade to take craftsmanship, as it generally will still be done before you begin increasing your trade route capacity by constructing markets in your commercial hubs.
