@@ -2,7 +2,7 @@
 The [[Harbor Opener]] is an alternative opener, and the second easiest [[Standard Opener|Standard Openers]]. It focuses on constructing harbors and later some commercial hubs and creating internal trade routes, which provide gold and food/production respectively.
 
 ## Rationale
-Districts get more expensive as more techs are researched, so by rushing currency and minimizing techs researched, districts can be produced for cheap while trade routes can increase food and production while working towards feudalism.
+Districts get more expensive as more techs are researched, so by rushing celestial navigation and minimizing techs researched, districts can be produced for cheap while trade routes can increase food and production while working towards feudalism.
 
 ## Priorities
 When following this opener the following should be prioritized:
