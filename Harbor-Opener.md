@@ -39,7 +39,8 @@ For this opener, the focus should be on rushing Celestial Navigation (which unlo
 
 ### Eurekas
 - Found a city on the Coast: Your first city should be a coastal city, so this is easy. **Settling on a lake does not count for this**.
-- Make a [[Trade Route|Trade Routes]]: Rush Foreign Trade in the civic tree, then buy a trader in your second city to send to your capital.
+- Find a Natural Wonder: Send your starter warrior and scout far away to find a wonder.
+- Improve 2 Sea Resources: Construct a builder instead of your second scout as per the build order given previously to meet this requirement.
 
 ### Extra Notes
 - A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmanship
