@@ -1,0 +1,2 @@
+# Definition
+The early game is characterized by a rush for Feudalism, the tech that starts the [[Midgame]] through the two extra build charges it grants to builders through the Serfdom [[Policy Card]]. During the early game players attempt to develop their empire through a [[Standard Opener|Standard Openers]], maximizing [[Food]], [[Production]], [[Gold]]/[[Faith]], and [[Culture]], approximately in that order to position themselves for the [[Midgame#Builder Wave]]
