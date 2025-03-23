@@ -16,7 +16,6 @@ When following this opener the following should be prioritized:
 - Early on:
     - Settle on the coast, as harbors will be your primary district for the early game
     - Try to get at least two coastal settles before settling inland
-    - Try to settle on rivers, as commercial hubs placed next to them get +2 to their gold output
 
 Go to [[Trade Routes#Internal Trade Routes]] for more information on maximizing trade route yields.
 
@@ -28,7 +27,7 @@ Classical:
 - Pen, Brush and Voice should always be selected first, as this helps rush Feudalism.
 
 Medieval:
-- Free Inquiry is standard for the boost to techs. To get the full benefit from the science granted by gold adjacency, use the Town Charters policy card granted by the Guilds civic to double gold adjacency.
+- Free Inquiry is standard for the boost to techs. To get the full benefit from the science granted by gold adjacency, use the Naval Infrastructure policy card granted by the Naval Tradition civic to double gold adjacency.
 
 Renaissance and Later:
 - After this point golden ages are very situational. Check the [[Golden Age]] page for more.
@@ -44,11 +43,11 @@ For this opener, the focus should be on rushing Celestial Navigation (which unlo
 
 ### Extra Notes
 - A detour can be taken for Irrigation, Animal Husbandry, or Mining to get three tile improvements, triggering the inspiration for Craftsmanship
-- Researching currency will be necessary for some inland cities, see [[Commercial Hub Opener##Tech Pathing]] for information on this.
+- Researching currency will be necessary for some inland cities, see the section on tech pathing in [[Commercial Hub Opener]] for information on this.
 - After researching celestial navigation and a tile-improvement granting tech, try to rush Apprenticeship to increase the production of mines in the [[Midgame]].
 
 ## Civic Pathing
-The commercial hub opener only depends on hitting a single civic earlier than usual: Foreign Trade. This unlocks traders, a key part of the commercial hub opener. Unlike the techs, however, it is acceptable to delay foreign trade to take craftsmanship, as it generally will still be done before you begin increasing your trade route capacity by constructing markets in your commercial hubs.
+The harbor opener only depends on hitting a single civic earlier than usual: Foreign Trade. This unlocks traders, a key part of the harbor opener. Unlike the techs, however, it is acceptable to delay foreign trade to take craftsmanship, as it generally will still be done before you begin increasing your trade route capacity by constructing lighthouses in your harbors.
 
 ![image](https://github.com/user-attachments/assets/d734afd2-1f48-4c5e-8471-103ba70d9198)
 
@@ -57,5 +56,5 @@ The commercial hub opener only depends on hitting a single civic earlier than us
 
 ### Extra notes
 - The bottom half of the tree starting with Mysticism can be delayed until the envoys or wonders are needed
-- Naval tradition can be skipped entirely
-- Guilds should be prioritized after feudalism for the +100% gold adjacency on commercial hubs given by the Town Charters policy card. This is key to maximizing the science granted by a Free Inquiry golden age.
+- Naval tradition is required to maximize yields from harbors
+- Naval tradition should be prioritized after feudalism for the +100% gold adjacency on harbors given by the Naval Infrastructure policy card. This is key to maximizing the science granted by a Free Inquiry golden age.
