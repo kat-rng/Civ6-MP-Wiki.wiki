@@ -10,5 +10,3 @@ This makes science production a net negative to empire development in the early 
 
 ![image](https://github.com/user-attachments/assets/e6180999-a7c3-444f-be40-3645a8097f96)
 An image showing the lack of quality techs for advancing empire development in the classical era (techs with no value for increasing food or production crossed out in red)
-
-
