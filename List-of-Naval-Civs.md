@@ -30,6 +30,6 @@ A naval civ is any civ that typically starts with a [[Harbor Opener]]. About 10/
 - Spain (coastal bias, but no buffs)
     - Philip II
 
-*Frequently banned
+*Frequently banned in FFA lobbies
 
 
