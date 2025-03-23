@@ -21,15 +21,17 @@ A naval civ is any civ that typically starts with a [[Harbor Opener]]. About 10/
     - Joao III
 
 ## Edge Cases
-- Japan
+- Japan (coastal bias, but no buffs)
     - Hojo Tokimune
     - Tokugawa*
-- Norway
+- Norway (builds lots of harbors and holy sites)
     - Harald Hardrada (Konge)
     - Harald Hardrada (Varangian)
-- Spain
+- Spain (coastal bias, but no buffs)
     - Philip II
 
-## Footnotes
 *Frequently banned
+
+## General Note
+Most nonreligious civs can be played with a harbor opener, assuming a coastal spawn
 
