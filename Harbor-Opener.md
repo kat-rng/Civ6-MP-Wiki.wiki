@@ -59,3 +59,6 @@ The harbor opener only depends on hitting a single civic earlier than usual: For
 - The bottom half of the tree starting with Mysticism can be delayed until the envoys or wonders are needed
 - Naval tradition is required to maximize yields from harbors
 - Naval tradition should be prioritized after feudalism for the +100% gold adjacency on harbors given by the Naval Infrastructure policy card. This is key to maximizing the science granted by a Free Inquiry golden age.
+
+## See Also
+[[List of Naval Civs]]
