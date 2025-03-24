@@ -1,5 +1,5 @@
 ## Definition
-A naval civ is any civ that typically starts with a [[Harbor Opener]]. About 15/78 (20%) of available picks are naval civs. It is worth noting that most nonreligious civs can be played with a harbor opener, assuming a coastal spawn.
+A naval civ is any civ that typically starts with a [[Harbor Opener]]. About 15/78 (20%) of available picks are naval civs, and 10/78 have water-related bonuses. It is worth noting that most nonreligious civs can be played with a harbor opener, assuming a coastal spawn.
 
 ## Standard Naval Civs
 - Australia
