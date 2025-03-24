@@ -23,11 +23,15 @@ Food is essential to increasing the population of cities, which is required to w
 # Culture
 Towards the end of the Ancient Era it it essential to build a plan to get high [[Culture]]. This is primarily done through some combination of the following:
 - Taking Moksha's promotions for increased culture
+- Running Moksha internal trade routes
 - Selecting the Pen, Brush and Voice [[Golden Age]] dedication
 - Selecting a pantheon that grants culture
-- Building monuments, building theater squares 
-- Competing for great writers, building wonders
+- Building monuments
+- Constructing theater squares 
+- Competing for great writers
+- Building wonders
 - Trading to a cultural city state with Amani assigned
 - Taking advantage of culture-generating tile improvements
+- Completing inspirations to reduce the amount of culture required to reach feudalism
 
 The more culture you produce, the faster you can unlock Feudalism and enter the [[Midgame]]. 
