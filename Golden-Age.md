@@ -13,7 +13,7 @@
     - Eurekas provide an additional 5% of Technology costs. Commercial Hubs and Harbors provide Science equal to their Gold bonus. 
 - Drums of War
     - +2 Horses and Iron per turn. +15% Production toward military units, Military Unit maintenance reduced by 1 gold. Encampments and their Buildings receive +1 Production. Encampment buildings receive +1 Culture. Grants culture equal to 40% of the combat strength of units killed.
-- Hic Son Dragones
+- Hic Sunt Dracones
     - New cities gain +3 Citizen Population and +2 Loyalty per turn. Naval and Embarked units gain +2 Movement. 
 - Reform the Coinage
     - Your Traders cannot be Plundered. International Trade Routes provide +3 Gold per specialty District in the foreign city. 
@@ -29,3 +29,53 @@
     - Unlocks the Eurekas for Satellites, Nuclear Fusion, and Nanotechnology if in the Information Era. When chosen in the Future Era the Eurekas for Smart Materials, Predictive Systems, and Offworld Mission are unlocked. +100% XP earned for all Air Units. Aluminum mines accumulate +2 more resources per turn. 
 - Automaton Warfare
     - Gain a Giant Death Robot in your capital. Receive 3 Uranium per turn. Uranium mines accumulate +1 more resource per turn. 
+
+## Dedications by Era
+Classical
+- **Monumentality**
+- **Pen, Brush and Voice**
+- Free Inquiry
+- Drums of War
+
+Medieval
+- Monumentality
+- Pen, Brush and Voice
+- **Free Inquiry**
+- Drums of War
+
+Renaissance
+- Monumentality
+- Hic Sunt Dracones
+- Reform the Coinage
+- Drums of War
+
+Industrial
+- Heartbeat of Steam
+- Hic Sunt Dracones
+- Reform the Coinage
+- To Arms!
+
+Modern
+- Heartbeat of Steam
+- Hic Sunt Dracones
+- Reform the Coinage
+- To Arms!
+
+Atomic
+- Wish You Were Here
+- Bodyguard of Lies
+- Sky and Stars
+- To Arms!
+
+Information
+- Wish You Were Here
+- Bodyguard of Lies
+- Sky and Stars
+- To Arms!
+- Automaton Warfare
+
+Future
+- Wish You Were Here
+- Bodyguard of Lies
+- Sky and Stars
+- Automaton Warfare
