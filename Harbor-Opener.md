@@ -72,7 +72,7 @@ The advantage of Harbors over Commercial Hubs comes primarily from the bonuses g
     * Seaport: +25% prod towards fleet and armada training, +2 gold on all coastal tiles, +2 food, +2 gold, +1 housing, +1 great admiral point
     * Stock Exchange: +8 gold (+12 when powered), +3 great merchant points
 
-As can be seen from the enormous bonuses to coastal tiles and production from the harbor buildings, it is generally regarded as a superior district to the commercial hub, especially for coastal cities that will have to work their coastal tiles.
+As can be seen from the enormous bonuses to coastal tiles and production from the harbor buildings, it is generally regarded as a superior district to the commercial hub. This is doubly true for coastal cities that will have to work their coastal tiles. Further, on lobbies with 0-1 other naval civs, it is far easier to get harbor-dependent wonders and Great Admirals, making this opening even more advantageous.
 
 ## See Also
 [[List of Naval Civs]]
