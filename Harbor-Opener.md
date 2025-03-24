@@ -22,6 +22,18 @@ Go to [[Trade Routes#Internal Trade Routes]] for more information on maximizing 
 ## Alternate First City Build Order
 For your first city, a strong alternate build order involves following the path: scout -> builder -> settler -> settler. This differs from the usual two scout start. This can be taken to trigger the eureka for celestial navigation by improving two sea resources, after which the builder can be used to scout the coastline. 
 
+## Advantages
+The advantage of Harbors over Commercial Hubs comes primarily from the bonuses granted by the Harbor's buildings. For a comparison:
+* T1 Building
+    * Lighthouse: +1 food, +1 food on coastal tiles, +1 gold, +1 housing, +2 housing extra if city is on the coast, +1 housing, +1 trade route capacity, +1 great admiral point
+    * Market: +2 gold, +1 trade route capacity, +1 great merchant point
+* T2 Building
+    * Shipyard: +prod equal to gold adjacency, +1 prod to all unimproved coastal tiles, +1 coal, +1 great admiral point
+    * Bank: +6 gold, trade routes from +2 gold, trade routes to +1 gold, +2 great merchant points
+* T3 Building
+    * Seaport: +25% prod towards fleet and armada training, +2 gold on all coastal tiles, +2 food, +2 gold, +1 housing, +1 great admiral point
+    * Stock Exchange: +8 gold (+12 when powered), +3 great merchant points
+
 ## Golden Age
 Classical:
 - Pen, Brush and Voice should always be selected first, as this helps rush Feudalism.
