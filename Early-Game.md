@@ -11,10 +11,23 @@ This makes science production a net negative to empire development in the early 
 ![image](https://github.com/user-attachments/assets/e6180999-a7c3-444f-be40-3645a8097f96)
 An image showing the lack of quality techs for advancing empire development in the classical era (techs with no value for increasing food or production crossed out in red)
 
-The fact that science is bad for empire development does not mean campuses can be ignored. As mentioned prior, districts get more expensive with the number of techs completed, so locking in costs of districts by placing them as soon as possible is optimal, even if they aren't completed. As such it is common to place two campuses with high adjacency bonuses (preferably outside the capital) early on to lock in their cost, then wait to complete them until reaching the [[Midgame]].
-
-# Food
+### Discounting Campuses
+The fact that science is bad for empire development does not mean campuses can be ignored. As mentioned prior, districts get more expensive with the number of techs completed, so locking in costs of districts by placing them as soon as possible is optimal, even if they aren't completed. As such it is common to place two campuses with high adjacency bonuses (preferably outside the capital) early on to lock in their cost, then wait to complete them until reaching the [[Midgame]]. This can be made more effective by taking advantage of [[District Discounting]] to decrease their cost further.
 
 # Production
+Getting good production early on is one of the primary objectives of the early game. Production allows your cities to produce districts, builders, settlers, and everything else that your empire needs to grow. As such it is a priority for early game empire development.
+
+# Food
+Food is essential to increasing the population of cities, which is required to work tiles for additional yields and hit thresholds for creating [[Districts]]. Since a sizable population is required to make expands useful, it should be the top priority of newly settled cities.
 
 # Culture
+Towards the end of the Ancient Era it it essential to build a plan to get high [[Culture]]. This is primarily done through some combination of the following:
+- Taking Moksha's promotions for increased culture
+- Selecting the Pen, Brush and Voice [[Golden Age]] dedication
+- Selecting a pantheon that grants culture
+- Building monuments, building theater squares 
+- Competing for great writers, building wonders
+- Trading to a cultural city state with Amani assigned
+- Taking advantage of culture-generating tile improvements
+
+The more culture you produce, the faster you can unlock Feudalism and enter the [[Midgame]]. 
