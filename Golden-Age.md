@@ -1,2 +1,2 @@
 # Overview
-[[Golden Ages]] are one of the most important mechanics for maximizing yields 
+[[Golden Ages|Golden Age]] are one of the most important mechanics for maximizing yields 
