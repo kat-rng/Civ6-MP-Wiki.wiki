@@ -24,7 +24,6 @@ Mechanics
 * [[Wonders]]
 
 Gameplay
-* [[Internal Trade Routes]]
 * [[Early Game]]
 * [[Midgame]]
 * [[Endgame]]
