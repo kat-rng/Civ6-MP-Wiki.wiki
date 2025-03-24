@@ -13,7 +13,7 @@ Openers
 
 Mechanics
 * [[Trade Routes]] - Needs info on externals
-* [[Golden Age]]
+* [[Era Score]]
 * [[City Placement]]
 * [[Amenities]]
 * [[Governors]]
