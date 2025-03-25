@@ -44,7 +44,8 @@ This contains simple ideas that make it easier to quickly make decisions, called
     - Place mines on all hills
     - Build farm triangles wherever they fit to increase population
     - Don't chop woods on tiles with resources you plan to work (luxes, animals, bananas)
-    - Make enough builders to do all the above
+    - Make enough builders to make sure your cities are only working improved tiles
+        - 2 builders per city minimum is a good target
 
 # Trade routes
 - Early game
