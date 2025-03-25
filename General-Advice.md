@@ -98,3 +98,17 @@ With few exceptions the government types selected are
     - Merchant Republic is preferred for nonreligious civs
 - T3: Fascism or Democracy
     - Fascism is preferred for warfare so is generally preferred when [[Playing for Second]]
+
+# Warfare
+- Walls are bad, the production is better used making units
+- Wars before the industrial era at the earliest set both sides back heavily
+    - They are called irrel wars for a reason
+- Wars in the modern era and later are good
+    - Pillaging for science and culture is crucial to benefiting from wars and is always worth it
+- Cavalry and Siege units are the best units to push with
+    - Tanks are a particularly big power spike, making Combustion an important technology to reach
+- Prebuild charriots and trebuchets
+    - These can later be cheaply upgraded with gold using the Professional Army policy card
+- City defenses scale with your strongest unit
+    - Players with stronger city centers are seen as less appealing targets
+- Placing a unit in a city increases its defenses by 10
