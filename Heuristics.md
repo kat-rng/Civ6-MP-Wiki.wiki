@@ -49,4 +49,4 @@ Heuristics are simple ideas that make it easier to quickly make decisions, but l
 # Trade routes
 - Early game
     - If a cultural city state is nearby, assign Amani to it and send traders there
-    - Otherwise, assign moksha to your capital and build a [[Trade Capital|Trade Routes#Trade Capital]]
+    - Otherwise, assign moksha to your capital and build a [[Trade Capital|Trade Routes#Creating a Trade Capital]]
