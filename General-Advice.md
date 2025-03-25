@@ -89,3 +89,9 @@ After Feudalism
     - Swap in the Wisselbanken policy card
     - Create scientific or cultural alliances with your neighbors
     - Send trade routes to whatever cities offer the highest yields
+
+# Government Types
+With few exceptions the government types selected are
+- T1: Classical Republic
+- T2: Merchant Republic or Theocracy
+- T3: Fascism or Democracy
