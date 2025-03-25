@@ -49,4 +49,8 @@ Heuristics are simple ideas that make it easier to quickly make decisions, but l
 # Trade routes
 - Early game
     - If a cultural city state is nearby, assign Amani to it and send traders there
-    - Otherwise, create a [[Trade Capital|Trade Routes#Creating a Trade Capital]], then assign Moksha to it and take his left side promotions
+    - Otherwise, create a [[Trade Capital|Trade Routes#Creating a Trade Capital]], then assign Moksha to it and take his left side promotions for culture on internal trade routes, and send your traders to it
+- After unlocking Diplomatic Service and the Wisselbanken policy card
+    - Swap in the Wisselbanken policy card
+    - Create scientific or cultural alliances with your neighbors
+    - Send trade routes to whatever cities offer the highest yields
