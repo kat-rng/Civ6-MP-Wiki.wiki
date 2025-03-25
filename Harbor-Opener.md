@@ -11,7 +11,7 @@ When following this opener the following should be prioritized:
 - Use full trade route capacity for internal trade routes to the capital to increase food and production
 - Identify nearby lakes, as these make for excellent city locations
 - Use gold to buy buildings, traders, and get era score
-- Buy or produce granaries in cities with low housing
+- Prioritize lighthouses in cities with low housing
 - Place the government plaza in whatever city you send your traders to to get +1 to food and production
 - Early on:
     - Settle on the coast, as harbors will be your primary district for the early game
