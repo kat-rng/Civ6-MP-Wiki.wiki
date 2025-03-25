@@ -32,6 +32,7 @@ This contains simple ideas that make it easier to quickly make decisions, called
     - Place aqueducts next to your intended industrial zone locations
 - Place aqueducts as soon as you unlock them to lock in cost, even when you won't build them for a while
 - Try to build a campus in every city in the [[Midgame]]
+    - Make sure they all have at least +3 adjacency to maximize the benefit from the Rationalism policy card
 
 # Builders
 - Before Feudalism
