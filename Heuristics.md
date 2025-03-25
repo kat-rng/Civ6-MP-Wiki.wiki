@@ -20,7 +20,7 @@ Heuristics are simple ideas that make it easier to quickly make decisions, but l
     - Try to get new luxury resources within your first two rings of cities
 - City count targets
     - 4-5 cities by the classical era
-    - 7-8 cities by the medieval era
+    - 7-9 cities by the medieval era
     - 8-12 cities by the renaissance era
     - Any cities beyond this should be gained through conquest
 
@@ -32,3 +32,21 @@ Heuristics are simple ideas that make it easier to quickly make decisions, but l
     - Place aqueducts next to your intended industrial zone locations
 - Place aqueducts as soon as you unlock them to lock in cost, even when you won't build them for a while
 - Try to build a campus in every city in the [[Midgame]]
+
+# Builders
+- Before Feudalism
+    - Make about 1 builder per city
+    - 2 builders if the city has a lot of good improvable resources
+    - Just before unlocking feudalism, queue a builder in every city to finish 1 turn after unlocking feudalism
+- After Feudalism
+    - Immediately swap in the Serfdom policy card
+    - Chop woods and stone to get extra production towards more builders, final settlers, and districts in new cities
+    - Place mines on all hills
+    - Build farm triangles wherever they fit to increase population
+    - Don't chop woods on tiles with resources you plan to work (luxes, animals, bananas)
+    - Make enough builders to do all the above
+
+# Trade routes
+- Early game
+    - If a cultural city state is nearby, assign Amani to it and send traders there
+    - Otherwise, assign moksha to your capital and build a [[Trade Capital|Trade Routes#Trade Capital]]
