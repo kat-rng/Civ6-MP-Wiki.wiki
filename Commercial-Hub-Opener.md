@@ -9,6 +9,7 @@ When following this opener the following should be prioritized:
 - Rush currency to unlock commercial hubs
 - Construct commercial hubs and markets in every city as soon as possible
 - Use gold to buy buildings, traders, and get era score.
+- Settle on fresh water for your first 3-4 cities, and prioritize aqueducts for future cities off freshwater
 - When running internals:
     - Place the government plaza in whatever city you send your traders to to get +1 to food and production.
     - Use full trade route capacity for internal trade routes to the capital to increase food and production
