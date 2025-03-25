@@ -1,7 +1,7 @@
 # Overview
 Heuristics are simple ideas that make it easier to quickly make decisions, but leave out more specific information that can be used to optimize strategies. Think of these as tools to make decisions easier, not hard rules.
 
-# Settling Cities
+# City Placement
 - Freshwater
     - Freshwater is less important for a [[Harbor Opener]], so this can be ignored for it
     - ALWAYS settle on freshwater if possible. This is especially important for your first 4 cities
@@ -9,7 +9,7 @@ Heuristics are simple ideas that make it easier to quickly make decisions, but l
     - Rivers are slightly better than lakes because they give
 - Distance
     - If it takes more than 7 turns to get to and settle your city, find a closer location
-    - The longer it takes to get to a city, the less value you get from it
+    - The longer it takes to get a city settled, the less value you get from it
 - Tiles
     - Try to get as many 2 food 2 prod tiles in your first ring around a city
     - 3-1 and 4-0 tiles in the first ring are also good
