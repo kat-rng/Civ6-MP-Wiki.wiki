@@ -24,6 +24,30 @@ This contains simple ideas that make it easier to quickly make decisions, called
     - 8-12 cities by the renaissance era
     - Any cities beyond this should be gained through conquest
 
+# Build Order in cities
+This is by far the most situational part of this page, so these are very weak guidelines.
+
+## Capital
+1. Scout -> Scout -> Settler -> Settler
+1. (Harbor) Scout -> Builder -> Settler -> Settler
+2. Monument, Builder, Settler, Scout, or some combination of the above
+3. Specialty District
+4. Government Plaza (typically) 
+5. Extra settler
+
+## Expands (new cities)
+1. Comhub/Harbor/Holy Site (if unlocked)
+2. Builder or Monument
+3. More settlers
+4. (At 4 population) place down a Campus until you have 2 with at least +3 adjacency
+5. (Upon unlock) place down aqueducts next to locations you expect to build Industrial Zones
+
+After Feudalism
+- Enough builders to only work improved tiles
+- At least 1 encampment in any city
+- Campus in every city, ideally with +3 adjacency
+- Industrial Zones, Theater Squares
+
 # District Placement
 - After building Comhubs, Harbors, or Holy Sites, place down two Campuses, then finish them when getting close to Feudalism
 - Unless you're rushing great writers, don't bother with more than a few theater squares early on
