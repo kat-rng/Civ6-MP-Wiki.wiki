@@ -24,7 +24,7 @@ Mechanics
 * [[Wonders]]
 
 Gameplay
-* [[Heuristics]]
+* [[General Advice]]
 * [[Early Game]]
 * [[Midgame]]
 * [[Endgame]]
