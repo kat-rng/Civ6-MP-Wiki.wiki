@@ -16,5 +16,5 @@ Heuristics are simple ideas that make it easier to quickly make decisions, but l
     - Always settle your first city on flatland, as BBG gives you a minimum of 3 food 1 prod
 - Amenities
     - Settling on a luxury resource you don't have the tech to grants you the amenity for free
-    - Settling on a new continent gives you a new set of luxury resources, so can be worth going out of the way to do
+    - Settling on a new continent gives you a new set of luxury resources, so it can be worth going out of the way to get them
     - Try to get new luxury resources within your first two rings of cities
