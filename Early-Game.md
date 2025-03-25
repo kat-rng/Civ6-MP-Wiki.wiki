@@ -18,7 +18,7 @@ The fact that science is bad for empire development does not mean campuses can b
 Getting good production early on is one of the primary objectives of the early game. Production allows your cities to produce districts, builders, settlers, and everything else that your empire needs to grow. As such it is a priority for early game empire development.
 
 # Food
-Food is essential to increasing the population of cities, which is required to work tiles for additional yields and hit thresholds for creating [[Districts]]. Since a sizable population is required to make expands useful, it should be the top priority of newly settled cities.
+Food is essential to increasing the population of cities, which is required to work tiles for additional yields and hit thresholds for creating [[Districts]]. Since a sizable population is required to make expands useful, newly settled cities should have a good amount of food yields in their first ring.
 
 # Culture
 Towards the end of the Ancient Era it it essential to build a plan to get high [[Culture]]. This is primarily done through some combination of the following:
