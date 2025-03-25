@@ -31,8 +31,12 @@ This contains simple ideas that make it easier to quickly make decisions, called
     - With less than +4 adjacency they generally aren't worth it
     - Place aqueducts next to your intended industrial zone locations
 - Place aqueducts as soon as you unlock them to lock in cost, even when you won't build them for a while
+    - This applies for other districts once you know where they will go
 - Try to build a campus in every city in the [[Midgame]]
     - Make sure they all have at least +3 adjacency to maximize the benefit from the Rationalism policy card
+- Water Parks and Entertainment Complexes
+    - They are only worth it if you can build zoos and aquariums in them to give amenities to nearby cities
+    - Only build as many as are required to cover every city with the regional bonuses
 
 # Builders
 - Before Feudalism
@@ -47,6 +51,11 @@ This contains simple ideas that make it easier to quickly make decisions, called
     - Don't chop woods on tiles with resources you plan to work (luxes, animals, bananas)
     - Make enough builders to make sure your cities are only working improved tiles
         - 2 builders per city minimum is a good target
+
+# Amenities
+- Each amenity you have can only impact 4 cities, even if you have multiple copies
+- Collect as many as possible
+- Trade excess amenities for amenities you don't have with other civilizations
 
 # Trade routes
 - Early game
