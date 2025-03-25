@@ -92,6 +92,9 @@ After Feudalism
 
 # Government Types
 With few exceptions the government types selected are
-- T1: Classical Republic
+- T1: Classical Republic 
+    - The Republican Legacy policy card is extremely good
 - T2: Merchant Republic or Theocracy
+    - Merchant Republic is preferred for nonreligious civs
 - T3: Fascism or Democracy
+    - Fascism is preferred for warfare so is generally preferred when [[Playing for Second]]
