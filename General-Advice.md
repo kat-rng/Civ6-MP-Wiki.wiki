@@ -1,5 +1,5 @@
 # Overview
-Heuristics are simple ideas that make it easier to quickly make decisions, but leave out more specific information that can be used to optimize strategies. Think of these as tools to make decisions easier, not hard rules.
+This contains simple ideas that make it easier to quickly make decisions, called heuristics. They leave out more specific information that can be used to optimize strategies. Think of these as tools to make decisions easier, not hard rules.
 
 # City Placement
 - Freshwater
