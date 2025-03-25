@@ -1,6 +1,9 @@
 # Overview
 [[Golden Ages|Golden Age]] are one of the most important mechanics for maximizing yields in the [[Early Game]] and one of the biggest stumbling points for most new players. They are 
 
+# Relevance
+Golden ages are key to making The first two golden ages are by far the most important, as Pen Brush and Voice and Free Inquiry provide huge boosts to culture and science respectively in the early game. Beyond this, they are less important, though still worth shooting for.
+
 # Era Score
 
 # Dedications
