@@ -8,9 +8,10 @@ Districts get more expensive as more techs are researched, so by rushing currenc
 When following this opener the following should be prioritized:
 - Rush currency to unlock commercial hubs
 - Construct commercial hubs and markets in every city as soon as possible
-- Use full trade route capacity for internal trade routes to the capital to increase food and production
 - Use gold to buy buildings, traders, and get era score.
-- Place the government plaza in whatever city you send your traders to to get +1 to food and production.
+- When running internals:
+    - Place the government plaza in whatever city you send your traders to to get +1 to food and production.
+    - Use full trade route capacity for internal trade routes to the capital to increase food and production
 - Early on:
     - Settle inland, as coasts require extra techs to exploit, and harbors are far less useful since markets already provide trade route capacity
     - Try to settle on rivers, as commercial hubs placed next to them get +2 to their gold output
