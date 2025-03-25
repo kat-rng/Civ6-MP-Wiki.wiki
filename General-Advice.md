@@ -80,6 +80,7 @@ After Feudalism
 - Each amenity you have can only impact 4 cities, even if you have multiple copies
 - Collect as many as possible
 - Trade excess amenities for amenities you don't have with other civilizations
+- Build zoos and aquariums in their respective districts in a central location to benefit from the extra amenities
 
 # Trade routes
 - Early game
